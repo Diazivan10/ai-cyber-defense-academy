@@ -11,10 +11,9 @@ Presentación sobre la categoría **LLM06:2026 Unbounded Consumption** del [OWAS
 | 🟣 Equipo Morado | Ejercicio conjunto con casos de prueba para laboratorio |
 | 🟠 Gerencia | Costo por token, escalada de costos, impacto reputacional y plan de acción 30-60-90 días |
 
-## Archivos
+## Presentación
 
-- 📄 [Ver presentación en PDF](./LLM06-2026-Consumo-sin-limites.pdf) (se abre directamente en el navegador)
-- 📊 [Descargar en PowerPoint](./LLM06-2026-Consumo-sin-limites.pptx) (incluye notas del orador)
+📄 [Ver presentación en PDF](./LLM06-2026-Consumo-sin-limites.pdf) (se abre directamente en el navegador)
 
 ## Fuentes
 
